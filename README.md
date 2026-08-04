@@ -260,6 +260,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/fathom/9187FF" height="14"/> [Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics) - Access Fathom Analytics data and reports about your sites
 - <img src="https://static.xx.fbcdn.net/rsrc.php/y9/r/tL_v571NdZ0.svg" height="14"/> [Facebook Ads](https://github.com/gomarble-ai/facebook-ads-mcp-server) - MCP server acting as an interface to the Facebook Ads, enabling programmatic access to Facebook Ads data and management features.
 - <img src="https://img.icons8.com/?size=48&id=ui4CTPMMDCFh&format=png" height="14"/> [Google Ads](https://github.com/gomarble-ai/google-ads-mcp-server) - MCP server acting as an interface to the Google Ads, enabling programmatic access to Google Ads data and management features.
+- <img src="https://github.com/houtini-ai.png" height="14"/> [SEO Audit Console](https://github.com/houtini-ai/seo-audit) - Technical SEO audits inside Claude: merges Google Search Console history, a first-party crawl and on-demand DataForSEO into one prioritised audit with paste-ready fixes and an interactive dashboard.
 <br />
 
 ## 📝 <a name="note-taking"></a>Note Taking
@@ -376,6 +377,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://www.creatify.ai/favicon.ico" height="14"/> [Creatify](https://github.com/TSavo/creatify-mcp) - MCP Server that exposes Creatify AI API capabilities for AI video generation, including avatar videos, URL-to-video conversion, text-to-speech, and AI-powered editing tools.
 - <img src="https://www.svgrepo.com/show/495208/data.svg" height="14"/> [ZenML](https://github.com/zenml-io/mcp-zenml)<sup><sup>⭐</sup></sup> - Chat with your MLOps and LLMOps pipelines using the [ZenML](https://www.zenml.io) MCP server
 
+- <img src="https://github.com/houtini-ai.png" height="14"/> [Houtini Gemini](https://github.com/houtini-ai/gemini-mcp) - Google Gemini's chat, research, image, SVG and video generation capabilities as MCP tools, with inline previews of created assets.
+- <img src="https://github.com/houtini-ai.png" height="14"/> [Houtini LM](https://github.com/houtini-ai/lm) - Delegate bounded work from Claude to any OpenAI-compatible LLM endpoint (LM Studio, Ollama, OpenRouter) - code tasks, reviews and multi-file analysis on a local model, preserving your Claude context and quota.
 <br />
 
 ## 💻 <a name="development-tools"></a>Development Tools
